@@ -4,7 +4,8 @@
     "compilerOptions": {
         "module": "NodeNext",
         "moduleResolution": "NodeNext",
-        "outDir": "./dist"
+        "outDir": "./dist",
+        "types": ["bun", "node"]
     },
     "exclude": [
         "__fixtures__",
