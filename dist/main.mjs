@@ -27574,10 +27574,11 @@ async function run() {
     debug(`teams: ${JSON.stringify(teams)}`);
     await synchronizeTeamData(client, org, authenticatedUser, teams, teamNamePrefix);
   } catch (error2) {
-    error(error2);
-    setFailed(error2.message);
+    const message = error2 instanceof Error ? error2 : String(error2);
+    error(message);
+    setFailed(message instanceof Error ? message.message : message);
   }
 }
 run();
 
-//# debugId=04C2D5B0B22AEDF664756E2164756E21
+//# debugId=31F1C77D553C0F7E64756E2164756E21
