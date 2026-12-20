@@ -16,7 +16,7 @@
         "@types/bun": "1.4.5",
         "@types/js-yaml": "4.0.9",
         "@types/node": "26.6.11",
-        "@vercel/ncc": "0.45.0",
+        "@vercel/ncc": "0.45.1",
         "baseline-browser-mapping": "2.11.40",
         "eslint": "10.16.0",
         "eslint-plugin-github": "6.1.2",
@@ -380,7 +380,7 @@
 
     "@unrs/resolver-binding-win32-x64-msvc": ["@unrs/resolver-binding-win32-x64-msvc@1.12.2", "", { "os": "win32", "cpu": "x64" }, "sha512-nAB74NfSNKknqQ1RrYj6uz8FcXEomu/MATJZxh/x+BArzN2U3JbOYC0APYzUIGhVY3m5hRxA8VPNdPBoG8txlA=="],
 
-    "@vercel/ncc": ["@vercel/ncc@0.45.0", "", { "bin": { "ncc": "dist/ncc/cli.js" } }, "sha512-8zPi1yO2mHpoKTD+e+Bf0ZT3e+sWHSOyGapm9s7b5R0gxJi3CiFTqmeQiMEyu6ejrz2s09M8JkEoUaTWjBJPQQ=="],
+    "@vercel/ncc": ["@vercel/ncc@0.45.1", "", { "bin": { "ncc": "dist/ncc/cli.js" } }, "sha512-hLLY3cTTbbTWDp2s358gihg7ALksYsd+CmwEC1vweK78kL4M30VZg5Uwqw9y0LwZmF0Awtbt/7ZQI54gWja9Ug=="],
 
     "acorn": ["acorn@8.18.0", "", { "bin": { "acorn": "bin/acorn" } }, "sha512-lGq+9yr1/GuAWaVYIHRjvvySG5/4VfKIvC8EWxStPdcDh/Ka7FG3twP6v4d5BkravUilhIAsG4Qj83t02LWUPQ=="],
 
