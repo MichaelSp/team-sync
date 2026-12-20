@@ -6,7 +6,7 @@
   "main": "dist/main.mjs",
   "types": "module",
   "scripts": {
-    "build": "bun build --entrypoint src/main.ts --target node --outdir dist --sourcemap=external && mv dist/main.js dist/main.mjs && mv dist/main.js.map dist/main.mjs.map",
+    "build": "tsc --noEmit && bun build --entrypoint src/main.ts --target node --outdir dist --sourcemap=external && mv dist/main.js dist/main.mjs && mv dist/main.js.map dist/main.mjs.map",
     "format": "prettier --write **/*.ts",
     "format-check": "prettier --check **/*.ts",
     "lint": "eslint src/**/*.ts",
@@ -35,9 +35,11 @@
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
+    "@octokit/plugin-rest-endpoint-methods": "^17.0.0",
     "@types/bun": "1.4.5",
     "@types/js-yaml": "4.0.9",
     "@types/node": "26.6.11",
+    "@typescript/native": "npm:typescript@7.0.2",
     "@vercel/ncc": "0.45.1",
     "baseline-browser-mapping": "2.11.40",
     "eslint": "10.16.0",
@@ -47,6 +49,6 @@
     "jest": "30.5.2",
     "prettier": "3.10.1",
     "ts-jest": "29.4.15",
-    "typescript": "6.0.3"
+    "typescript": "npm:@typescript/typescript6@6.0.2"
   }
 }

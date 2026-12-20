@@ -25,8 +25,9 @@ async function run(): Promise<void> {
 
     await synchronizeTeamData(client, org, authenticatedUser, teams, teamNamePrefix)
   } catch (error) {
-    core.error(error)
-    core.setFailed(error.message)
+    const message = error instanceof Error ? error : String(error)
+    core.error(message)
+    core.setFailed(message instanceof Error ? message.message : message)
   }
 }
 
