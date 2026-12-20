@@ -38,7 +38,7 @@
     "@octokit/plugin-rest-endpoint-methods": "^17.0.0",
     "@types/bun": "1.4.5",
     "@types/js-yaml": "4.0.9",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@typescript/native": "npm:typescript@7.0.2",
     "@vercel/ncc": "0.45.0",
     "baseline-browser-mapping": "2.11.40",
