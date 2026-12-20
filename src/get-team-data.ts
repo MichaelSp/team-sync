@@ -1,12 +1,9 @@
 import {context} from '@actions/github'
-import {RestEndpointMethods} from '@octokit/plugin-rest-endpoint-methods/dist-types/generated/method-types'
+import type {Api} from '@octokit/plugin-rest-endpoint-methods'
 import {load} from 'js-yaml'
 import {TeamData} from './team-data'
 
-export async function getTeamData(
-  client: RestEndpointMethods,
-  teamDataPath: string
-): Promise<TeamData> {
+export async function getTeamData(client: Api['rest'], teamDataPath: string): Promise<TeamData> {
   const teamDataContent: string = await fetchContent(client, teamDataPath)
 
   if (teamDataPath.toLowerCase().endsWith('.json')) {
@@ -16,7 +13,7 @@ export async function getTeamData(
   }
 }
 
-async function fetchContent(client: RestEndpointMethods, repoPath: string): Promise<string> {
+async function fetchContent(client: Api['rest'], repoPath: string): Promise<string> {
   const response = await client.repos.getContent({
     owner: context.repo.owner,
     repo: context.repo.repo,
