@@ -1,10 +1,10 @@
 import * as core from '@actions/core'
-import {RestEndpointMethods} from '@octokit/plugin-rest-endpoint-methods/dist-types/generated/method-types'
+import type {Api} from '@octokit/plugin-rest-endpoint-methods'
 import slugify from '@sindresorhus/slugify'
 import {TeamData} from './team-data'
 
 export async function synchronizeTeamData(
-  client: RestEndpointMethods,
+  client: Api['rest'],
   org: string,
   authenticatedUser: string,
   teams: TeamData,
@@ -52,7 +52,7 @@ function prefixName(unprefixedName: string, prefix: string): string {
 }
 
 async function removeFormerTeamMembers(
-  client: RestEndpointMethods,
+  client: Api['rest'],
   org: string,
   teamSlug: string,
   existingMembers: string[],
@@ -69,7 +69,7 @@ async function removeFormerTeamMembers(
 }
 
 async function addNewTeamMembers(
-  client: RestEndpointMethods,
+  client: Api['rest'],
   org: string,
   teamSlug: string,
   existingMembers: string[],
@@ -84,7 +84,7 @@ async function addNewTeamMembers(
 }
 
 async function createTeamWithNoMembers(
-  client: RestEndpointMethods,
+  client: Api['rest'],
   org: string,
   teamName: string,
   teamSlug: string,
@@ -103,7 +103,7 @@ async function createTeamWithNoMembers(
 }
 
 async function getExistingTeamAndMembers(
-  client: RestEndpointMethods,
+  client: Api['rest'],
   org: string,
   teamSlug: string
 ): Promise<{existingTeam: any | null; existingMembers: string[]}> {
