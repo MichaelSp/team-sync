@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.9.2](https://github.com/MichaelSp/team-sync/compare/v0.9.1...v0.9.2) (2026-12-20)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @sindresorhus/slugify to v4 ([#72](https://github.com/MichaelSp/team-sync/issues/72)) ([fbc86b4](https://github.com/MichaelSp/team-sync/commit/fbc86b49832499fd219f04617dba6977a646785b))
+
 ## [0.9.0](https://github.com/MichaelSp/team-sync/compare/v0.8.0...v0.9.0) (2026-04-29)
 
 
